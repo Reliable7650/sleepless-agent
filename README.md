@@ -11,6 +11,10 @@
 
 </div>
 
+<p align="center">
+  <a href="https://x.com/Womanhood1877"><img alt="Fork contact on X · @Womanhood1877" src="https://img.shields.io/badge/Fork%20contact-%40Womanhood1877-18181B?style=flat-square&amp;logo=x&amp;logoColor=white&amp;labelColor=27272A"></a>
+</p>
+
 Have Claude Code Pro but not using it at night? Transform it into an AgentOS that handles your ideas and tasks while you sleep. This is a 24/7 AI assistant daemon powered by Claude Code CLI and Python Agent SDK that processes both random thoughts and serious tasks via Slack with isolated workspaces.
 
 ## 📰 News
